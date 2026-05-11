@@ -33,6 +33,12 @@ set OPENCV_DIR=C:/opencv/build
 "D:\Qt\Tools\QtCreator\bin\jom.exe" release
 ```
 
+也可以在 VS2022 x64 Native Tools Command Prompt 中直接运行：
+
+```bat
+build_release_vs2022.bat
+```
+
 生成文件位于 `release\QtImageViewer.exe`。Release 构建时 `.pro` 会尝试把 `opencv_world480.dll` 复制到 `release` 目录；Qt 运行库可以用 `windeployqt` 部署：
 
 ```bat
