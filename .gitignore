@@ -1,0 +1,39 @@
+# Qt / qmake build output
+build*/
+.qmake.stash
+Makefile
+Makefile.*
+object_script.*
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.moc
+
+# Build directories
+debug/
+release/
+x64/
+Win32/
+
+# Compiler and linker output
+*.obj
+*.o
+*.ilk
+*.pdb
+*.idb
+*.exp
+*.lib
+*.dll
+*.exe
+
+# Visual Studio / Qt Creator user files
+.vs/
+*.suo
+*.user
+*.user.*
+*.VC.db
+*.VC.opendb
+
+# OS files
+.DS_Store
+Thumbs.db
